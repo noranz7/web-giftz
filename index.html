@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>For Saif 💙</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background: black;
+  overflow-y: auto;
+  overflow-x: hidden;
+  font-family: Arial;
+  color: white;
+  text-align: center;
+}
+
+/* الشفق */
+.aurora {
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at 50% 50%, rgba(0,255,200,0.15), transparent 60%),
+              radial-gradient(circle at 30% 70%, rgba(150,0,255,0.15), transparent 60%),
+              radial-gradient(circle at 70% 30%, rgba(0,150,255,0.15), transparent 60%);
+  animation: moveAurora 20s infinite linear;
+  z-index: -1;
+}
+
+@keyframes moveAurora {
+  0% { transform: translate(-10%, -10%) rotate(0deg); }
+  50% { transform: translate(10%, 10%) rotate(180deg); }
+  100% { transform: translate(-10%, -10%) rotate(360deg); }
+}
+
+/* النجوم */
+.star {
+  position: fixed;
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 0 6px white;
+  animation: twinkle 4s infinite ease-in-out;
+}
+
+@keyframes twinkle {
+  0%,100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.5); }
+}
+
+/* زرار البداية */
+#startBtn {
+  margin-top: 40vh;
+  padding: 15px 30px;
+  font-size: 18px;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* النص */
+#text {
+  width: 80%;
+  margin: auto;
+  margin-top: 50px;
+  font-size: 20px;
+  line-height: 1.8;
+  display: none;
+  background: rgba(0,0,0,0.5);
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* الجزء النهائي */
+#finalSection {
+  display: none;
+  margin-top: 30px;
+  margin-bottom: 50px;
+}
+
+#finalImage {
+  max-width: 300px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.5);
+  animation: fadeIn 2s ease forwards;
+}
+
+/* كلمة US */
+#usText {
+  margin-top: 10px;
+  font-size: 24px;
+  letter-spacing: 3px;
+  color: white;
+  text-shadow: 0 0 10px white, 0 0 20px rgba(255,255,255,0.7);
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px white; }
+  to { text-shadow: 0 0 20px white, 0 0 30px rgba(255,255,255,0.8); }
+}
+
+/* زر الأغنية */
+#playBtn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="aurora"></div>
+
+<button id="startBtn">اضغط هنا يا سيف 💙</button>
+
+<div id="text"></div>
+
+<div id="finalSection">
+  <img id="finalImage" src="PUT_IMAGE_LINK_HERE">
+  
+  <div id="usText">US 💙</div>
+
+  <button id="playBtn">🎵 شغّل الأغنية</button>
+</div>
+
+<audio id="music" src="PUT_MP3_LINK_HERE"></audio>
+
+<script>
+// النجوم
+for (let i = 0; i < 120; i++) {
+  let star = document.createElement("div");
+  star.className = "star";
+  star.style.top = Math.random() * 100 + "%";
+  star.style.left = Math.random() * 100 + "%";
+  star.style.animationDelay = Math.random() * 5 + "s";
+  document.body.appendChild(star);
+}
+
+// النص
+let message = `سيف، أنا عارفة اني لسه عارفاك امبارح حرفيًا، بس بجد أنا ارتحتلك فشخ فوق ما انت تتخيل، شخصيتك لطيفة اوي بجد حتى لو ده كان چست الـFirst impression، أنا بجد مُمتنة اوي اني عرفت شخص زيك، بعد ما انا كنت فقدت الامل خلاص فكل حاجة مبسوطة فشخ أن لحن عرفني على شخص كتكوت اويايوياويي كداهو زيك بجد، انا اصلا كنت شايفة الولاد كلهم بالمعنى الحرفي شبه بعض ومفيش فرق بينهم، بس بجد انت لطيف اوي وانا شايفاك بجد مش شبه المرضى المراهقين دول، ربنا يديمك ليا بجد ونفضل صحاب دايمًا، أنا بس مصدومة اوي رغم اننا لسه عارفين بعض امبارح بس اتعودت عليك فشخ كأني عارفاك بقالي مليون سنه بجد، ارتحتلك بشكل غريب اوي رغم اني مش بدي ثقتي أو راحتي دي لحد أنا لسه عارفاه، وبحب دايمًا اخد وقت طويل عشان اتعود، بس انا اتعودت عليك بجد من اول تعارف بيننا، بجدية شكرًا انك دخلت حياتي بجد دي كانت احسن هدية عامةً ”دخولك حياتي“، اوعدك اني مش هبعد فيوم وهيكا وكذلك أنا واثقة انك مش هتبعد، بجد شكرا اوي 😭😭🙏🙏💌`;
+
+let i = 0;
+
+document.getElementById("startBtn").onclick = function() {
+  this.style.display = "none";
+  document.getElementById("text").style.display = "block";
+
+  let interval = setInterval(() => {
+    document.getElementById("text").innerHTML += message[i];
+    i++;
+
+    if (i >= message.length) {
+      clearInterval(interval);
+      document.getElementById("finalSection").style.display = "block";
+    }
+  }, 45);
+};
+
+// تشغيل الأغنية
+document.getElementById("playBtn").onclick = function() {
+  document.getElementById("music").play();
+};
+</script>
+
+</body>
+</html>
